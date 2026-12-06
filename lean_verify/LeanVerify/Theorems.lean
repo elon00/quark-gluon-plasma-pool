@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms quark_gluon_plasma_pool_reentrancy_blocked
+#print axioms quark_gluon_plasma_pool_underpaid_rejected
+#print axioms quark_gluon_plasma_pool_zero_owner_rejected
+#print axioms quark_gluon_plasma_pool_mint_preserves_cap
+#print axioms quark_gluon_plasma_pool_mint_conserves_supply_diff
+end LeanVerify
